@@ -34,7 +34,7 @@ The mods are partly depending on each other, so for the best gameplay experience
 | Weaponry | guns, weapon potions, darts, gloves, a turret, a backpack |
 | GnomeScience | jetpack, ZAP gun, crawling boots |
 | MuricaGnomes | the arcane launcher and more |
-| AlternateDudes | occasionally exchange the old man with other, more challanging targets. Only may happen in day 6+ |
+| AlternateDudes | occasionally exchange the old man with other, more challenging targets. Only may happen in day 6+ |
 | Velociraptor | a portal event with a laser raptor |
 | DeeperForest | the hunter Waldemar, a trip to the dragon's cave, kobolds, mushrooms, the Throne of Bones |
 | Yaoki | the samurai gnome's sublevel in the deep swamp, a punk as the house's human, the Kappa |
