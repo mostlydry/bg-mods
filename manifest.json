@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "published": "2026-12-04T16:31:10Z",
+  "published": "2026-12-04T18:33:32Z",
   "updater": {
-    "version": "0.3.3",
-    "file": "plugins/GnomeUpdater-0.3.3.dll",
-    "sha256": "f2dc620cbeb99eda0789870940ad6de9d6c5433a90931a554e43a9c3287c768d",
-    "size": 133120
+    "version": "0.3.4",
+    "file": "plugins/GnomeUpdater-0.3.4.dll",
+    "sha256": "3cd5eb1d1c46d606ed7ee30c85a220d80be69ce1f84e79c2b9ea026ce9a27780",
+    "size": 150016
   },
   "mods": [
     {
@@ -45,9 +45,9 @@
     },
     {
       "name": "GnomeJoint",
-      "version": "3.5.3",
-      "file": "mods/GnomeJoint-3.5.3.dll",
-      "sha256": "9c58db7dbcb78f594e33ce3dd99d3eff18347732e259432dbcce00bc57ecb3f2",
+      "version": "3.5.4",
+      "file": "mods/GnomeJoint-3.5.4.dll",
+      "sha256": "94794f6c8d5dd966d1435714f5815b534261f4e84c9e6f2231e53a9b3b95477d",
       "size": 2647552
     },
     {
@@ -91,6 +91,20 @@
       "file": "mods/Yaoki-0.6.1.dll",
       "sha256": "65f388b911b086f4ca5bb587b28ab440119ced0002c2fe0ada9c85bda6d82298",
       "size": 41465344
+    }
+  ],
+  "audio": [
+    {
+      "name": "fireman.mp3",
+      "file": "audio/fireman.mp3",
+      "sha256": "9b6318141044b83b45701e104fba451c995c92f0fb372c4fcd19440c2c383b26",
+      "size": 2889216
+    },
+    {
+      "name": "remstunes-reggae.mp3",
+      "file": "audio/remstunes-reggae.mp3",
+      "sha256": "c0d78d8a1bb1e9d97d61b034e7c24d5e08267ab8a1427185071a944ca7b3fd82",
+      "size": 6263536
     }
   ]
 }

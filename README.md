@@ -20,9 +20,11 @@ Mods for *Burglin' Gnomes* (MelonLoader 0.7.3).
 **Multiplayer:** every player needs the same mods in the same versions (only Perf is local). When you join, the mods compare
 themselves with the host's and warn you about differences.
 
-**Languages:** these mods are completely designed to work in English, Spanish or German. Other languages are currently not supported.
-
 The mods are partly depending on each other, so for the best gameplay experience it is recommended to use all of them together.
+
+## Languages
+
+These mods are completely designed to work in English, Spanish or German. Other languages are currently not supported.
 
 ## The mods
 
@@ -49,5 +51,6 @@ Gnome Joint, Weaponry and Geld each carry the save table that keeps item numbers
 - `manifest.json` - the list GnomeUpdater reads (name, version, file, sha256, size).
 - `mods/<Mod>-<version>.dll` - the mods.
 - `plugins/GnomeUpdater-<version>.dll` - the updater.
+- `audio/` - two reggae tracks for `Mods/Audio` (the boombox and the Legendary Blunt play them; GnomeUpdater puts them there): `remstunes-reggae.mp3` by remstunes (the Legendary Blunt's default song) and `fireman.mp3` by firemansuperhero.
 
 This repository contains no files of the game itself.
