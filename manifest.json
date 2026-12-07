@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-07T13:19:24Z",
+  "published": "2026-12-07T21:17:28Z",
   "updater": {
     "version": "0.3.5",
     "file": "plugins/GnomeUpdater-0.3.5.dll",
@@ -17,30 +17,30 @@
     },
     {
       "name": "Bar",
-      "version": "2.4.2",
-      "file": "mods/Bar-2.4.2.dll",
-      "sha256": "c4585ada5dbd9f948c7e2c7326b2c4f80e67c1a82c9aa54fa197e545009943c2",
-      "size": 19902464
+      "version": "2.4.4",
+      "file": "mods/Bar-2.4.4.dll",
+      "sha256": "5288647ffdf9a6f6afcea5cf381bfae0f0cc39031cbfeec70889eaaba41fc090",
+      "size": 21985280
     },
     {
       "name": "DeeperForest",
-      "version": "0.8.2",
-      "file": "mods/DeeperForest-0.8.2.dll",
-      "sha256": "7393b58f83301619d05cb98434e3ae1c466e6847b074aa09f0b8382b147172ae",
-      "size": 27884032
+      "version": "0.8.4",
+      "file": "mods/DeeperForest-0.8.4.dll",
+      "sha256": "ddbf39095cf24528ddab2bf6bfc15e5f083d38c43c6f3db9d24a26dcb66123c7",
+      "size": 27886080
     },
     {
       "name": "FrogCave",
-      "version": "0.9.1",
-      "file": "mods/FrogCave-0.9.1.dll",
-      "sha256": "6c05103dd7a52500228572268bc4663d2d2a26d894669174d7cbf8cc8964c1c7",
-      "size": 13033984
+      "version": "0.9.2",
+      "file": "mods/FrogCave-0.9.2.dll",
+      "sha256": "076fd9bdf60167b4aa5908b1870160ce405d97f1c28e8cf833d0333fcb75b314",
+      "size": 13033472
     },
     {
       "name": "Geld",
-      "version": "1.4.8",
-      "file": "mods/Geld-1.4.8.dll",
-      "sha256": "1ab769b4287acf74fcbd68fca95b25359a32c8e79133d26f7c3af04524f1f84c",
+      "version": "1.4.9",
+      "file": "mods/Geld-1.4.9.dll",
+      "sha256": "4231dbffbe775db0f4560d0a3d8e029365dfb4782150941169b19cfa3a1159d3",
       "size": 6605312
     },
     {
@@ -66,10 +66,10 @@
     },
     {
       "name": "Perf",
-      "version": "0.3.0",
-      "file": "mods/Perf-0.3.0.dll",
-      "sha256": "a019340f75818a9ffbe7b5a328c355716e140195d8ba6d9c0336c0cfdcf49612",
-      "size": 85504
+      "version": "0.3.1",
+      "file": "mods/Perf-0.3.1.dll",
+      "sha256": "21d3ca5fc6cbd693f509d8f73b8fca3428b806a97539d8b329a0e9ef4f8d844a",
+      "size": 89088
     },
     {
       "name": "Velociraptor",
