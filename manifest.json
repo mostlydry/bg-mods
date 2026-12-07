@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-04T18:33:32Z",
+  "published": "2026-12-07T07:25:08Z",
   "updater": {
     "version": "0.3.4",
     "file": "plugins/GnomeUpdater-0.3.4.dll",
@@ -17,38 +17,38 @@
     },
     {
       "name": "Bar",
-      "version": "2.3.9",
-      "file": "mods/Bar-2.3.9.dll",
-      "sha256": "8b67327d50251f91a82bfaa044d5c80aaaf94bd0bf6131147a95a574d98efa31",
-      "size": 19884544
+      "version": "2.4.1",
+      "file": "mods/Bar-2.4.1.dll",
+      "sha256": "a3ba4f68c769665ffe4ebbbf4cdf64e5148d71b50f6e903808c3d308cec7c96c",
+      "size": 19899392
     },
     {
       "name": "DeeperForest",
-      "version": "0.8.1",
-      "file": "mods/DeeperForest-0.8.1.dll",
-      "sha256": "061b14fb36ddbc60a13cd43a1dfc9153bffb7a248b5024109eef6491c5d52246",
-      "size": 27881472
+      "version": "0.8.2",
+      "file": "mods/DeeperForest-0.8.2.dll",
+      "sha256": "7393b58f83301619d05cb98434e3ae1c466e6847b074aa09f0b8382b147172ae",
+      "size": 27884032
     },
     {
       "name": "FrogCave",
-      "version": "0.8.8",
-      "file": "mods/FrogCave-0.8.8.dll",
-      "sha256": "60509dcff24dee0ca22e786384255ca8b8ae955c567c1715a97556541db56ac6",
-      "size": 13028352
+      "version": "0.9.0",
+      "file": "mods/FrogCave-0.9.0.dll",
+      "sha256": "20ff36e2ed32cb9a8147661716e3919abf3be5c75775812fd33b3f2880863be7",
+      "size": 13031936
     },
     {
       "name": "Geld",
-      "version": "1.4.5",
-      "file": "mods/Geld-1.4.5.dll",
-      "sha256": "fa07ca8a5d00d0818c15402a339a38492c25a93023e2eb0d985076987b30e269",
-      "size": 6594560
+      "version": "1.4.7",
+      "file": "mods/Geld-1.4.7.dll",
+      "sha256": "a58aaba3d867992e5c6f3b0190ef4cfe8f9b07eb9ae3e76b7ae6cf886ed11473",
+      "size": 6597632
     },
     {
       "name": "GnomeJoint",
-      "version": "3.5.4",
-      "file": "mods/GnomeJoint-3.5.4.dll",
-      "sha256": "94794f6c8d5dd966d1435714f5815b534261f4e84c9e6f2231e53a9b3b95477d",
-      "size": 2647552
+      "version": "3.5.6",
+      "file": "mods/GnomeJoint-3.5.6.dll",
+      "sha256": "765d52ec73b243bdb62c565a7e0123f32381c755399a6647820a2e457d376a0b",
+      "size": 2651648
     },
     {
       "name": "GnomeScience",
@@ -59,10 +59,10 @@
     },
     {
       "name": "MuricaGnomes",
-      "version": "1.9.3",
-      "file": "mods/MuricaGnomes-1.9.3.dll",
-      "sha256": "08044d13665669ab0152e76e024146d8b1280a51e30d7483c2249f873481cea1",
-      "size": 5424128
+      "version": "1.9.4",
+      "file": "mods/MuricaGnomes-1.9.4.dll",
+      "sha256": "8de5ee15c335c7e0da3486a70725bcb59069f4a4669f9be1a78d10461604202d",
+      "size": 5426176
     },
     {
       "name": "Perf",
@@ -80,17 +80,17 @@
     },
     {
       "name": "Weaponry",
-      "version": "1.9.4",
-      "file": "mods/Weaponry-1.9.4.dll",
-      "sha256": "2307e796f719560e030225b062cf4bcdd07c00c2fc64e50082f13d5a0180ad9e",
-      "size": 4192768
+      "version": "1.9.5",
+      "file": "mods/Weaponry-1.9.5.dll",
+      "sha256": "e3a2e32e7954cc751e322415a800612c75ee2cc54096001cd4b35cfb05ffe78c",
+      "size": 4193792
     },
     {
       "name": "Yaoki",
-      "version": "0.6.1",
-      "file": "mods/Yaoki-0.6.1.dll",
-      "sha256": "65f388b911b086f4ca5bb587b28ab440119ced0002c2fe0ada9c85bda6d82298",
-      "size": 41465344
+      "version": "0.6.2",
+      "file": "mods/Yaoki-0.6.2.dll",
+      "sha256": "59a4db3a86ff0bcc6416f6a22918621fd2c97b399cba93a3657fef6fd5cc9a9b",
+      "size": 41466880
     }
   ],
   "audio": [
