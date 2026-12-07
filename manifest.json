@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "published": "2026-12-07T07:25:08Z",
+  "published": "2026-12-07T13:19:24Z",
   "updater": {
-    "version": "0.3.4",
-    "file": "plugins/GnomeUpdater-0.3.4.dll",
-    "sha256": "3cd5eb1d1c46d606ed7ee30c85a220d80be69ce1f84e79c2b9ea026ce9a27780",
-    "size": 150016
+    "version": "0.3.5",
+    "file": "plugins/GnomeUpdater-0.3.5.dll",
+    "sha256": "df9ca4116bd6294b59043a23a55ae5c1d3a8eca9f1a2b8d4533f490d17e8d09f",
+    "size": 153600
   },
   "mods": [
     {
@@ -17,10 +17,10 @@
     },
     {
       "name": "Bar",
-      "version": "2.4.1",
-      "file": "mods/Bar-2.4.1.dll",
-      "sha256": "a3ba4f68c769665ffe4ebbbf4cdf64e5148d71b50f6e903808c3d308cec7c96c",
-      "size": 19899392
+      "version": "2.4.2",
+      "file": "mods/Bar-2.4.2.dll",
+      "sha256": "c4585ada5dbd9f948c7e2c7326b2c4f80e67c1a82c9aa54fa197e545009943c2",
+      "size": 19902464
     },
     {
       "name": "DeeperForest",
@@ -31,24 +31,24 @@
     },
     {
       "name": "FrogCave",
-      "version": "0.9.0",
-      "file": "mods/FrogCave-0.9.0.dll",
-      "sha256": "20ff36e2ed32cb9a8147661716e3919abf3be5c75775812fd33b3f2880863be7",
-      "size": 13031936
+      "version": "0.9.1",
+      "file": "mods/FrogCave-0.9.1.dll",
+      "sha256": "6c05103dd7a52500228572268bc4663d2d2a26d894669174d7cbf8cc8964c1c7",
+      "size": 13033984
     },
     {
       "name": "Geld",
-      "version": "1.4.7",
-      "file": "mods/Geld-1.4.7.dll",
-      "sha256": "a58aaba3d867992e5c6f3b0190ef4cfe8f9b07eb9ae3e76b7ae6cf886ed11473",
-      "size": 6597632
+      "version": "1.4.8",
+      "file": "mods/Geld-1.4.8.dll",
+      "sha256": "1ab769b4287acf74fcbd68fca95b25359a32c8e79133d26f7c3af04524f1f84c",
+      "size": 6605312
     },
     {
       "name": "GnomeJoint",
-      "version": "3.5.6",
-      "file": "mods/GnomeJoint-3.5.6.dll",
-      "sha256": "765d52ec73b243bdb62c565a7e0123f32381c755399a6647820a2e457d376a0b",
-      "size": 2651648
+      "version": "3.5.8",
+      "file": "mods/GnomeJoint-3.5.8.dll",
+      "sha256": "874eb0711473462bdd620a8429ea6260c50da67cc224e18d55ab77ddfa44fef8",
+      "size": 2652672
     },
     {
       "name": "GnomeScience",
@@ -59,17 +59,17 @@
     },
     {
       "name": "MuricaGnomes",
-      "version": "1.9.4",
-      "file": "mods/MuricaGnomes-1.9.4.dll",
-      "sha256": "8de5ee15c335c7e0da3486a70725bcb59069f4a4669f9be1a78d10461604202d",
-      "size": 5426176
+      "version": "1.9.5",
+      "file": "mods/MuricaGnomes-1.9.5.dll",
+      "sha256": "fa19e0dcd8f040b2488b1593e98518d03bfe20a8ff0b7fd80d5a0686b3f67004",
+      "size": 5426688
     },
     {
       "name": "Perf",
-      "version": "0.2.9",
-      "file": "mods/Perf-0.2.9.dll",
-      "sha256": "7c7e88a0f1a2f9772b0fe6d7f7a4cfef012831cb527bd471a9e3c0f049ddd9cf",
-      "size": 83456
+      "version": "0.3.0",
+      "file": "mods/Perf-0.3.0.dll",
+      "sha256": "a019340f75818a9ffbe7b5a328c355716e140195d8ba6d9c0336c0cfdcf49612",
+      "size": 85504
     },
     {
       "name": "Velociraptor",
