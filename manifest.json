@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-07T23:47:49Z",
+  "published": "2026-12-08T01:35:59Z",
   "updater": {
     "version": "0.3.5",
     "file": "plugins/GnomeUpdater-0.3.5.dll",
@@ -17,10 +17,10 @@
     },
     {
       "name": "Bar",
-      "version": "2.5.1",
-      "file": "mods/Bar-2.5.1.dll",
-      "sha256": "a13c64c0f9bff12e3428a41fb5579b83e9c329b224a1a24420bde2347b8a0554",
-      "size": 22288384
+      "version": "2.5.4",
+      "file": "mods/Bar-2.5.4.dll",
+      "sha256": "7399af1f73d42b7e05237b3f4ba47f6664e28ccd370229168b452badcc6c99f9",
+      "size": 22290432
     },
     {
       "name": "DeeperForest",
