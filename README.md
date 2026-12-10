@@ -41,7 +41,7 @@ These mods are completely designed to work in English, Spanish or German. Other 
 | DeeperForest | the hunter Waldemar, a trip to the dragon's cave, kobolds, mushrooms, the Throne of Bones |
 | Yaoki | the samurai gnome's sublevel in the deep swamp, a punk as the house's human, the Kappa |
 | FrogCave | a stone frog on the mountaintop that leads into a frog cave |
-| DeepOcean | an anchor to walk on the sea floor, and crabs on the island level (in development) |
+| DeepOcean | an anchor to walk on the sea floor, crabs on the island level, a lost spellbook that opens a trip to the Deep Ocean with a sunken temple and its treasure (in development) |
 | Perf | a log watcher (local only) especially for betatesting |
 | GnomeUpdater | installs and updates the mods from this repository (a plugin, goes into `Plugins/`) |
 
