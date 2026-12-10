@@ -30,7 +30,7 @@ These mods are completely designed to work in English, Spanish or German. Other 
 
 | Mod | What it adds |
 |---|---|
-| GnomeJoint | cannabis strains and super strains, pipes and other substances, the fairy's wishes, goals, dice, potions, Faerie Detector |
+| GnomeJoint | cannabis strains and super strains, pipes and other substances, the fairy's wishes, goals, dice, potions, Faerie Detector, a joint for the main menu's logo |
 | Bar | more house upgrades (find a hammer first), a bar with drinks, a boombox, a big bong, the alchemist's table, a marble turret, friendly NPCs and a sublevel |
 | Geld | money as loot, chest limits, Blackjack, the Coin Press, a slot machine, a recipe book |
 | Weaponry | guns, weapon potions, darts, gloves, a turret, a backpack |

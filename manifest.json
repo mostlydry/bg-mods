@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-10T11:13:51Z",
+  "published": "2026-12-10T15:08:35Z",
   "updater": {
     "version": "0.3.5",
     "file": "plugins/GnomeUpdater-0.3.5.dll",
@@ -17,10 +17,10 @@
     },
     {
       "name": "Bar",
-      "version": "2.5.4",
-      "file": "mods/Bar-2.5.4.dll",
-      "sha256": "7399af1f73d42b7e05237b3f4ba47f6664e28ccd370229168b452badcc6c99f9",
-      "size": 22290432
+      "version": "2.5.6",
+      "file": "mods/Bar-2.5.6.dll",
+      "sha256": "8699ddbaa1bc49df4967cd7f44555b810a7ba56f9e813385f132115390fcd732",
+      "size": 22292992
     },
     {
       "name": "DeeperForest",
@@ -52,10 +52,10 @@
     },
     {
       "name": "GnomeJoint",
-      "version": "3.5.8",
-      "file": "mods/GnomeJoint-3.5.8.dll",
-      "sha256": "874eb0711473462bdd620a8429ea6260c50da67cc224e18d55ab77ddfa44fef8",
-      "size": 2652672
+      "version": "3.6.0",
+      "file": "mods/GnomeJoint-3.6.0.dll",
+      "sha256": "fcb715322bbc22a818a889e2bc409018f1de32dce0c3e3b44b49fc643f8a82a4",
+      "size": 2723840
     },
     {
       "name": "GnomeScience",
@@ -66,17 +66,17 @@
     },
     {
       "name": "MuricaGnomes",
-      "version": "1.9.5",
-      "file": "mods/MuricaGnomes-1.9.5.dll",
-      "sha256": "fa19e0dcd8f040b2488b1593e98518d03bfe20a8ff0b7fd80d5a0686b3f67004",
-      "size": 5426688
+      "version": "1.9.6",
+      "file": "mods/MuricaGnomes-1.9.6.dll",
+      "sha256": "182ee8ccedf49ff974575ec4056d2a5c3fd37d560a0e0708c3fb09ef639f0c90",
+      "size": 5427200
     },
     {
       "name": "Perf",
-      "version": "0.3.1",
-      "file": "mods/Perf-0.3.1.dll",
-      "sha256": "21d3ca5fc6cbd693f509d8f73b8fca3428b806a97539d8b329a0e9ef4f8d844a",
-      "size": 89088
+      "version": "0.3.5",
+      "file": "mods/Perf-0.3.5.dll",
+      "sha256": "978b3692dce9a0604f48cb4d5fcb324991daf7781da3a82bcd2e34b200a4630a",
+      "size": 105472
     },
     {
       "name": "Velociraptor",
