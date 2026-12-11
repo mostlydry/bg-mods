@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-10T19:44:54Z",
+  "published": "2026-12-11T10:58:02Z",
   "updater": {
     "version": "0.3.5",
     "file": "plugins/GnomeUpdater-0.3.5.dll",
@@ -52,9 +52,9 @@
     },
     {
       "name": "GnomeJoint",
-      "version": "3.6.0",
-      "file": "mods/GnomeJoint-3.6.0.dll",
-      "sha256": "fcb715322bbc22a818a889e2bc409018f1de32dce0c3e3b44b49fc643f8a82a4",
+      "version": "3.6.1",
+      "file": "mods/GnomeJoint-3.6.1.dll",
+      "sha256": "a70647313bea15f4895beb677f13e5385ad2d15ab7ffd8a2a7ee0d088d60d675",
       "size": 2723840
     },
     {
