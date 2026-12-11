@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-11T10:58:02Z",
+  "published": "2026-12-11T21:38:57Z",
   "updater": {
     "version": "0.3.5",
     "file": "plugins/GnomeUpdater-0.3.5.dll",
@@ -17,17 +17,17 @@
     },
     {
       "name": "Bar",
-      "version": "2.5.6",
-      "file": "mods/Bar-2.5.6.dll",
-      "sha256": "8699ddbaa1bc49df4967cd7f44555b810a7ba56f9e813385f132115390fcd732",
-      "size": 22292992
+      "version": "2.5.7",
+      "file": "mods/Bar-2.5.7.dll",
+      "sha256": "450b57480ba7c4538793d051c206f61f21497b56fd9a8f72aa15cca0cb79ce8b",
+      "size": 22292480
     },
     {
       "name": "DeeperForest",
-      "version": "0.8.4",
-      "file": "mods/DeeperForest-0.8.4.dll",
-      "sha256": "ddbf39095cf24528ddab2bf6bfc15e5f083d38c43c6f3db9d24a26dcb66123c7",
-      "size": 27886080
+      "version": "0.8.5",
+      "file": "mods/DeeperForest-0.8.5.dll",
+      "sha256": "d47b9f5d742eeb64955d80f0d49d4c79eb8e5ba806cf0ccc3bd92c350d15800d",
+      "size": 27887104
     },
     {
       "name": "DeepOcean",
@@ -45,24 +45,24 @@
     },
     {
       "name": "Geld",
-      "version": "1.5.0",
-      "file": "mods/Geld-1.5.0.dll",
-      "sha256": "70116651e1ecec854c55d7345d313e6562b5418b66ef0842c257e9a3eb74d434",
-      "size": 6605824
+      "version": "1.5.3",
+      "file": "mods/Geld-1.5.3.dll",
+      "sha256": "72c2f1b29b2e114af42546a57b8bab202eb81e95a4def66787cf160ff7b60ffc",
+      "size": 6642688
     },
     {
       "name": "GnomeJoint",
-      "version": "3.6.1",
-      "file": "mods/GnomeJoint-3.6.1.dll",
-      "sha256": "a70647313bea15f4895beb677f13e5385ad2d15ab7ffd8a2a7ee0d088d60d675",
-      "size": 2723840
+      "version": "3.6.2",
+      "file": "mods/GnomeJoint-3.6.2.dll",
+      "sha256": "67df8cea5c9755416b67c461c997e0d01ea3150a9314c2cc41851c16199124ae",
+      "size": 2737664
     },
     {
       "name": "GnomeScience",
-      "version": "1.9.1",
-      "file": "mods/GnomeScience-1.9.1.dll",
-      "sha256": "4e1fcdafa35cd1d7249ccbedafd48bc6100f4d95c6d9d090e4b279f5552566e8",
-      "size": 16468480
+      "version": "1.9.4",
+      "file": "mods/GnomeScience-1.9.4.dll",
+      "sha256": "a65da778f624fc20a1596668d7d5a0a55db4a5a74d915c9e116f5917fbc3c13e",
+      "size": 16472064
     },
     {
       "name": "MuricaGnomes",
