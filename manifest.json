@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-13T16:16:32Z",
+  "published": "2026-12-13T17:28:21Z",
   "updater": {
     "version": "0.3.5",
     "file": "plugins/GnomeUpdater-0.3.5.dll",
@@ -80,10 +80,10 @@
     },
     {
       "name": "Support",
-      "version": "0.1.1",
-      "file": "mods/Support-0.1.1.dll",
-      "sha256": "f8eb3b04e99c6d5d9b42c05e9eeb06aa12a6ff92a48cae39354fcead1c7f20e6",
-      "size": 2672128
+      "version": "0.2.2",
+      "file": "mods/Support-0.2.2.dll",
+      "sha256": "ea8263a212352da8bc43262187b9b909ac6932761dec0e7e1c64d631583c9629",
+      "size": 2705408
     },
     {
       "name": "Velociraptor",
