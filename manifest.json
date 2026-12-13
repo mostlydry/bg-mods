@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-13T13:07:28Z",
+  "published": "2026-12-13T16:16:32Z",
   "updater": {
     "version": "0.3.5",
     "file": "plugins/GnomeUpdater-0.3.5.dll",
@@ -73,10 +73,10 @@
     },
     {
       "name": "Perf",
-      "version": "0.3.5",
-      "file": "mods/Perf-0.3.5.dll",
-      "sha256": "978b3692dce9a0604f48cb4d5fcb324991daf7781da3a82bcd2e34b200a4630a",
-      "size": 105472
+      "version": "0.3.6",
+      "file": "mods/Perf-0.3.6.dll",
+      "sha256": "e14882e2b82908a359505bf2c6a36fa1261feca3e40376ea3d51f019671a77b2",
+      "size": 107008
     },
     {
       "name": "Support",
