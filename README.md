@@ -42,6 +42,7 @@ These mods are completely designed to work in English, Spanish or German. Other 
 | Yaoki | the samurai gnome's sublevel in the deep swamp, a punk as the house's human, the Kappa |
 | FrogCave | a stone frog on the mountaintop that leads into a frog cave |
 | DeepOcean | an anchor to walk on the sea floor, crabs on the island level, a lost spellbook that opens a trip to the Deep Ocean with a sunken temple and its treasure, and a shark (in development) |
+| Support | Angelome, a gnome angel who flies into the lobby after a lost run and grants the team one wish: weapons, resources, joints, a fairy's surprise or the answer to a question (new) |
 | Perf | a log watcher (local only) especially for betatesting |
 | GnomeUpdater | installs and updates the mods from this repository (a plugin, goes into `Plugins/`) |
 

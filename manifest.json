@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-13T11:38:49Z",
+  "published": "2026-12-13T13:07:28Z",
   "updater": {
     "version": "0.3.5",
     "file": "plugins/GnomeUpdater-0.3.5.dll",
@@ -52,10 +52,10 @@
     },
     {
       "name": "GnomeJoint",
-      "version": "3.6.2",
-      "file": "mods/GnomeJoint-3.6.2.dll",
-      "sha256": "67df8cea5c9755416b67c461c997e0d01ea3150a9314c2cc41851c16199124ae",
-      "size": 2737664
+      "version": "3.6.3",
+      "file": "mods/GnomeJoint-3.6.3.dll",
+      "sha256": "b4702db3b61255e00619ad36fd304d9ff0a46cd0aa7cf8bf5d613ea684c36384",
+      "size": 2738176
     },
     {
       "name": "GnomeScience",
@@ -77,6 +77,13 @@
       "file": "mods/Perf-0.3.5.dll",
       "sha256": "978b3692dce9a0604f48cb4d5fcb324991daf7781da3a82bcd2e34b200a4630a",
       "size": 105472
+    },
+    {
+      "name": "Support",
+      "version": "0.1.1",
+      "file": "mods/Support-0.1.1.dll",
+      "sha256": "f8eb3b04e99c6d5d9b42c05e9eeb06aa12a6ff92a48cae39354fcead1c7f20e6",
+      "size": 2672128
     },
     {
       "name": "Velociraptor",
