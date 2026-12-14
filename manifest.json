@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "published": "2026-12-14T16:10:31Z",
+  "published": "2026-12-14T20:34:55Z",
   "updater": {
-    "version": "0.3.6",
-    "file": "plugins/GnomeUpdater-0.3.6.dll",
-    "sha256": "9973496a294d5c1b7409f2b369d71f7eaa601744cdae5dff58462a2465260ada",
-    "size": 153600
+    "version": "0.3.7",
+    "file": "plugins/GnomeUpdater-0.3.7.dll",
+    "sha256": "228092a5244ff461719cd996ae77c281e59a055431efc93040a4eaf13cf20fbc",
+    "size": 155136
   },
   "mods": [
     {
@@ -52,10 +52,10 @@
     },
     {
       "name": "GnomeJoint",
-      "version": "3.6.6",
-      "file": "mods/GnomeJoint-3.6.6.dll",
-      "sha256": "8e81e29a675ff865a92956f23b112f4fba34ef1c7f78422db7cdecc71d7c1805",
-      "size": 2744832
+      "version": "3.6.7",
+      "file": "mods/GnomeJoint-3.6.7.dll",
+      "sha256": "f206a263060245abe4a08101e8ea24e2321c1fc38b1646acce0c0ddf4a417798",
+      "size": 2748928
     },
     {
       "name": "GnomeScience",
@@ -80,10 +80,10 @@
     },
     {
       "name": "Support",
-      "version": "0.3.0",
-      "file": "mods/Support-0.3.0.dll",
-      "sha256": "e78c469059e82bf1f962ab574e20aaf94cadffba12a7f202cd009fd04f04e18b",
-      "size": 2728960
+      "version": "0.3.2",
+      "file": "mods/Support-0.3.2.dll",
+      "sha256": "9b401869fd8aa87eebf6b9630533065acadaa5a61f2fcf6346c4bbb696d8967e",
+      "size": 2731520
     },
     {
       "name": "Velociraptor",
