@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-14T00:48:09Z",
+  "published": "2026-12-14T16:10:31Z",
   "updater": {
     "version": "0.3.6",
     "file": "plugins/GnomeUpdater-0.3.6.dll",
@@ -24,24 +24,24 @@
     },
     {
       "name": "DeeperForest",
-      "version": "0.8.6",
-      "file": "mods/DeeperForest-0.8.6.dll",
-      "sha256": "fbc16ff748ccc334818dd6aaca58c1cea650c590b27431fd2969a00dd0835e4e",
-      "size": 27890176
+      "version": "0.8.7",
+      "file": "mods/DeeperForest-0.8.7.dll",
+      "sha256": "cefc6afa1340d67139e9881c7c79eba04e7f87d07de34bcd9f28ef2197f7130a",
+      "size": 27892224
     },
     {
       "name": "DeepOcean",
-      "version": "0.7.2",
-      "file": "mods/DeepOcean-0.7.2.dll",
-      "sha256": "a41b307c04d9841a01ecb95d8a7bc0306fe1889b3099cca590d5fcfd9e6ec960",
-      "size": 4361728
+      "version": "0.7.3",
+      "file": "mods/DeepOcean-0.7.3.dll",
+      "sha256": "b3c378d247e8e2817fc884a21a66b1eb5e70d773a8e2f2d2c82042585c69f7b8",
+      "size": 4365312
     },
     {
       "name": "FrogCave",
-      "version": "0.9.3",
-      "file": "mods/FrogCave-0.9.3.dll",
-      "sha256": "f3d481e1ce6221fe38823b2dd328b630f14fe3aa550887d53166fb48520278e7",
-      "size": 13037056
+      "version": "0.9.4",
+      "file": "mods/FrogCave-0.9.4.dll",
+      "sha256": "d957409f2767912f24afcb64b41a15b5df5abe989b4a40f3a3dcb2361b33494d",
+      "size": 13040128
     },
     {
       "name": "Geld",
@@ -59,9 +59,9 @@
     },
     {
       "name": "GnomeScience",
-      "version": "1.9.5",
-      "file": "mods/GnomeScience-1.9.5.dll",
-      "sha256": "2df219992225ca83a3c1204e40b627913e4d305e787e0997060fcf17d79a2bed",
+      "version": "1.9.6",
+      "file": "mods/GnomeScience-1.9.6.dll",
+      "sha256": "09d786015d3f3ff344156cdf8e1dab81cf8de2aeb780b9785c444dac44caf4bd",
       "size": 16475136
     },
     {
@@ -80,10 +80,10 @@
     },
     {
       "name": "Support",
-      "version": "0.2.6",
-      "file": "mods/Support-0.2.6.dll",
-      "sha256": "9782407e34c039e5d5e7a9ea052286000d02fc51b42cd77ebd9b94b994eb2e47",
-      "size": 2712064
+      "version": "0.3.0",
+      "file": "mods/Support-0.3.0.dll",
+      "sha256": "e78c469059e82bf1f962ab574e20aaf94cadffba12a7f202cd009fd04f04e18b",
+      "size": 2728960
     },
     {
       "name": "Velociraptor",
@@ -101,10 +101,10 @@
     },
     {
       "name": "Yaoki",
-      "version": "0.6.3",
-      "file": "mods/Yaoki-0.6.3.dll",
-      "sha256": "d46c6c2f1bf42fe00f1c63b72da96187c4f55d3ba36122b710f5cc677b10b5b5",
-      "size": 41470464
+      "version": "0.6.4",
+      "file": "mods/Yaoki-0.6.4.dll",
+      "sha256": "9f586bf60a13b3e7ee6847472211fc3f6fa881a864a17774e1897d0b6904fcb0",
+      "size": 41473536
     }
   ],
   "audio": [
