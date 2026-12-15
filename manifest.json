@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "published": "2026-12-14T20:34:55Z",
+  "published": "2026-12-15T21:02:55Z",
   "updater": {
-    "version": "0.3.7",
-    "file": "plugins/GnomeUpdater-0.3.7.dll",
-    "sha256": "228092a5244ff461719cd996ae77c281e59a055431efc93040a4eaf13cf20fbc",
-    "size": 155136
+    "version": "0.3.8",
+    "file": "plugins/GnomeUpdater-0.3.8.dll",
+    "sha256": "6d6fb9438a8218fb8903bc5e519bd16324906735fa49bbb8e14698f969f41b4c",
+    "size": 157184
   },
   "mods": [
     {
@@ -31,10 +31,10 @@
     },
     {
       "name": "DeepOcean",
-      "version": "0.7.3",
-      "file": "mods/DeepOcean-0.7.3.dll",
-      "sha256": "b3c378d247e8e2817fc884a21a66b1eb5e70d773a8e2f2d2c82042585c69f7b8",
-      "size": 4365312
+      "version": "0.7.5",
+      "file": "mods/DeepOcean-0.7.5.dll",
+      "sha256": "3825a586259a559293c342b1dd7ad94a9bd640a8e93b1788d75b1960a52a535f",
+      "size": 4367360
     },
     {
       "name": "FrogCave",
@@ -73,17 +73,17 @@
     },
     {
       "name": "Perf",
-      "version": "0.3.6",
-      "file": "mods/Perf-0.3.6.dll",
-      "sha256": "e14882e2b82908a359505bf2c6a36fa1261feca3e40376ea3d51f019671a77b2",
+      "version": "0.3.7",
+      "file": "mods/Perf-0.3.7.dll",
+      "sha256": "b24290c46477a33bc75181725a4294cbcbd72dff904fb13a43bf82bd3ae25699",
       "size": 107008
     },
     {
       "name": "Support",
-      "version": "0.3.2",
-      "file": "mods/Support-0.3.2.dll",
-      "sha256": "9b401869fd8aa87eebf6b9630533065acadaa5a61f2fcf6346c4bbb696d8967e",
-      "size": 2731520
+      "version": "0.3.3",
+      "file": "mods/Support-0.3.3.dll",
+      "sha256": "17c6c9e497a4daf7a4d1d244d8ee5121224040ae9c3ebf3fe0d63d5cb5af3ce2",
+      "size": 2739200
     },
     {
       "name": "Velociraptor",
@@ -94,10 +94,10 @@
     },
     {
       "name": "Weaponry",
-      "version": "1.9.6",
-      "file": "mods/Weaponry-1.9.6.dll",
-      "sha256": "aba08525b16a1696dcb542c3a673e386e2db3b0f22a1a34050a76aa28af55466",
-      "size": 4197376
+      "version": "1.9.7",
+      "file": "mods/Weaponry-1.9.7.dll",
+      "sha256": "aa22b802249991de685d7e0a65df602f16fdd318d4b571d7648a2a9e2c5be143",
+      "size": 4197888
     },
     {
       "name": "Yaoki",
