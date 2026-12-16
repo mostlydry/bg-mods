@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-15T21:02:55Z",
+  "published": "2026-12-16T00:07:22Z",
   "updater": {
     "version": "0.3.8",
     "file": "plugins/GnomeUpdater-0.3.8.dll",
@@ -17,30 +17,30 @@
     },
     {
       "name": "Bar",
-      "version": "2.6.3",
-      "file": "mods/Bar-2.6.3.dll",
-      "sha256": "3bdc2e3baabe33aa900260a8910f82a09352db2851da69593f2510395f9c9438",
-      "size": 22313984
+      "version": "2.6.4",
+      "file": "mods/Bar-2.6.4.dll",
+      "sha256": "1e60364cd5c90df75f74ceb40106fda446f81fbbdadd3e09053b2fd4fd696dcb",
+      "size": 22315520
     },
     {
       "name": "DeeperForest",
-      "version": "0.8.7",
-      "file": "mods/DeeperForest-0.8.7.dll",
-      "sha256": "cefc6afa1340d67139e9881c7c79eba04e7f87d07de34bcd9f28ef2197f7130a",
+      "version": "0.8.8",
+      "file": "mods/DeeperForest-0.8.8.dll",
+      "sha256": "fa57fde53614faf05c41a31b47ea4196c16c13cadfee56ecf1b0d6e35c156b68",
       "size": 27892224
     },
     {
       "name": "DeepOcean",
-      "version": "0.7.5",
-      "file": "mods/DeepOcean-0.7.5.dll",
-      "sha256": "3825a586259a559293c342b1dd7ad94a9bd640a8e93b1788d75b1960a52a535f",
-      "size": 4367360
+      "version": "0.7.9",
+      "file": "mods/DeepOcean-0.7.9.dll",
+      "sha256": "c50ab28d4296f25934c6d6291b93877cb188239f17b66ebfa9dc2f345bb36411",
+      "size": 5343232
     },
     {
       "name": "FrogCave",
-      "version": "0.9.4",
-      "file": "mods/FrogCave-0.9.4.dll",
-      "sha256": "d957409f2767912f24afcb64b41a15b5df5abe989b4a40f3a3dcb2361b33494d",
+      "version": "0.9.5",
+      "file": "mods/FrogCave-0.9.5.dll",
+      "sha256": "7d5631cbe7926eb8f2a271a01273fdb2212d0b3e35758bc4fbb3d8c7e373afe6",
       "size": 13040128
     },
     {
@@ -52,10 +52,10 @@
     },
     {
       "name": "GnomeJoint",
-      "version": "3.6.7",
-      "file": "mods/GnomeJoint-3.6.7.dll",
-      "sha256": "f206a263060245abe4a08101e8ea24e2321c1fc38b1646acce0c0ddf4a417798",
-      "size": 2748928
+      "version": "3.6.8",
+      "file": "mods/GnomeJoint-3.6.8.dll",
+      "sha256": "3a9f6e3c89d1f80091d0bf2875be8f3a4fcd239348b50bd33962cbab7f3ca35f",
+      "size": 2752512
     },
     {
       "name": "GnomeScience",
@@ -80,10 +80,10 @@
     },
     {
       "name": "Support",
-      "version": "0.3.3",
-      "file": "mods/Support-0.3.3.dll",
-      "sha256": "17c6c9e497a4daf7a4d1d244d8ee5121224040ae9c3ebf3fe0d63d5cb5af3ce2",
-      "size": 2739200
+      "version": "0.3.5",
+      "file": "mods/Support-0.3.5.dll",
+      "sha256": "16904d2eb300fcd9860de5c144f15ebf6e2f817fb8f515725f18abca8b1d8b97",
+      "size": 2740224
     },
     {
       "name": "Velociraptor",
@@ -101,9 +101,9 @@
     },
     {
       "name": "Yaoki",
-      "version": "0.6.4",
-      "file": "mods/Yaoki-0.6.4.dll",
-      "sha256": "9f586bf60a13b3e7ee6847472211fc3f6fa881a864a17774e1897d0b6904fcb0",
+      "version": "0.6.5",
+      "file": "mods/Yaoki-0.6.5.dll",
+      "sha256": "99054ff3b30a60328b8c446b0cc46cdf28c28a0829444a49b191405dd926d812",
       "size": 41473536
     }
   ],
