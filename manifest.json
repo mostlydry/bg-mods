@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-16T00:29:21Z",
+  "published": "2026-12-16T11:41:34Z",
   "updater": {
     "version": "0.3.8",
     "file": "plugins/GnomeUpdater-0.3.8.dll",
@@ -17,10 +17,10 @@
     },
     {
       "name": "Bar",
-      "version": "2.6.4",
-      "file": "mods/Bar-2.6.4.dll",
-      "sha256": "1e60364cd5c90df75f74ceb40106fda446f81fbbdadd3e09053b2fd4fd696dcb",
-      "size": 22315520
+      "version": "2.6.6",
+      "file": "mods/Bar-2.6.6.dll",
+      "sha256": "f198b1966f9e0907001ec9eed2a9bed9cb2c2e74387f8beb1c131f66ea661ee0",
+      "size": 22316032
     },
     {
       "name": "DeeperForest",
@@ -31,10 +31,10 @@
     },
     {
       "name": "DeepOcean",
-      "version": "0.8.0",
-      "file": "mods/DeepOcean-0.8.0.dll",
-      "sha256": "741636810cbb70fd697e2c723ecba0a42494e8ac077e386c11fae0ad289d7ac3",
-      "size": 5351936
+      "version": "0.8.6",
+      "file": "mods/DeepOcean-0.8.6.dll",
+      "sha256": "925ccbf5ec9579873858e8e05d800046ef9b62a5b9b599eacbd797a2d06e30c9",
+      "size": 12981248
     },
     {
       "name": "FrogCave",
