@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-22T18:17:00Z",
+  "published": "2026-12-22T20:08:57Z",
   "updater": {
     "version": "0.3.8",
     "file": "plugins/GnomeUpdater-0.3.8.dll",
@@ -17,17 +17,17 @@
     },
     {
       "name": "Bar",
-      "version": "2.6.7",
-      "file": "mods/Bar-2.6.7.dll",
-      "sha256": "694aebf1404c924262ce3ddf55ecde6f4b6319cc911a8696450f858922eecd3a",
+      "version": "2.6.8",
+      "file": "mods/Bar-2.6.8.dll",
+      "sha256": "0290e990d502fe9801029516397b4fa8f587a8cd632c8d73306f571589b0b945",
       "size": 22317056
     },
     {
       "name": "DeeperForest",
-      "version": "0.8.8",
-      "file": "mods/DeeperForest-0.8.8.dll",
-      "sha256": "fa57fde53614faf05c41a31b47ea4196c16c13cadfee56ecf1b0d6e35c156b68",
-      "size": 27892224
+      "version": "0.9.1",
+      "file": "mods/DeeperForest-0.9.1.dll",
+      "sha256": "4fc6972e8aeadff9bb0232961786e4f2546c2e4b2647b46b6087ea94e71b4c09",
+      "size": 27905536
     },
     {
       "name": "DeepOcean",
