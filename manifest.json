@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-22T11:08:00Z",
+  "published": "2026-12-22T14:22:00Z",
   "updater": {
     "version": "0.3.8",
     "file": "plugins/GnomeUpdater-0.3.8.dll",
@@ -31,10 +31,10 @@
     },
     {
       "name": "DeepOcean",
-      "version": "1.0.0",
-      "file": "mods/DeepOcean-1.0.0.dll",
-      "sha256": "84ba0d314e28d43b563c03178ec55c587237157b195b7d674492fce323cf4200",
-      "size": 18400256
+      "version": "1.0.2",
+      "file": "mods/DeepOcean-1.0.2.dll",
+      "sha256": "878c8a17255ad5687d674967715699726eacc504e83fb928b02a9fc6c529653b",
+      "size": 18403840
     },
     {
       "name": "FrogCave",
