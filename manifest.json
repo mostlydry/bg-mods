@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-24T03:05:44Z",
+  "published": "2026-12-24T03:16:07Z",
   "updater": {
     "version": "0.3.8",
     "file": "plugins/GnomeUpdater-0.3.8.dll",
@@ -31,10 +31,10 @@
     },
     {
       "name": "DeepOcean",
-      "version": "1.1.4",
-      "file": "mods/DeepOcean-1.1.4.dll",
-      "sha256": "dc5d65d477b2e583801c639b9deef67499d24177ce2b433bd902c4cf3730d648",
-      "size": 22023680
+      "version": "1.1.5",
+      "file": "mods/DeepOcean-1.1.5.dll",
+      "sha256": "d4a5184896943ee49d122ebeab430db9a7ff82608643b6266d4880ac6da8efff",
+      "size": 22025728
     },
     {
       "name": "FrogCave",
@@ -101,10 +101,10 @@
     },
     {
       "name": "Yaoki",
-      "version": "0.6.5",
-      "file": "mods/Yaoki-0.6.5.dll",
-      "sha256": "99054ff3b30a60328b8c446b0cc46cdf28c28a0829444a49b191405dd926d812",
-      "size": 41473536
+      "version": "0.6.6",
+      "file": "mods/Yaoki-0.6.6.dll",
+      "sha256": "59c71e9fa2097e6d814029d33df1a099a52f7f1695b2e067c6c392ff268172e4",
+      "size": 41474048
     }
   ],
   "audio": [
