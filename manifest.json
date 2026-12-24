@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-23T13:12:00Z",
+  "published": "2026-12-24T01:14:18Z",
   "updater": {
     "version": "0.3.8",
     "file": "plugins/GnomeUpdater-0.3.8.dll",
@@ -31,10 +31,10 @@
     },
     {
       "name": "DeepOcean",
-      "version": "1.0.9",
-      "file": "mods/DeepOcean-1.0.9.dll",
-      "sha256": "a70a1e2095b2c411c7904e4c844e89ca5a76451aeb32c90e1be800c50c933e3a",
-      "size": 18416640
+      "version": "1.1.0",
+      "file": "mods/DeepOcean-1.1.0.dll",
+      "sha256": "8d7edbc8bd894dc754eb189ecf812947f009706c45f1f081cdd15b4126af63e3",
+      "size": 18429440
     },
     {
       "name": "FrogCave",
@@ -59,10 +59,10 @@
     },
     {
       "name": "GnomeScience",
-      "version": "1.9.7",
-      "file": "mods/GnomeScience-1.9.7.dll",
-      "sha256": "0f23a4de3e50631f7e658a7a1f943b0d24f80b7dbc8e7ab5b9e1e0821c5ecca1",
-      "size": 16476672
+      "version": "1.9.8",
+      "file": "mods/GnomeScience-1.9.8.dll",
+      "sha256": "cb3fc9c640370edb059e678c23ad5b40d3784ffaca3225cc3ae71be118fdec97",
+      "size": 16477696
     },
     {
       "name": "MuricaGnomes",
