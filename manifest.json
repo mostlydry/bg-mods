@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-24T01:14:18Z",
+  "published": "2026-12-24T03:05:44Z",
   "updater": {
     "version": "0.3.8",
     "file": "plugins/GnomeUpdater-0.3.8.dll",
@@ -31,10 +31,10 @@
     },
     {
       "name": "DeepOcean",
-      "version": "1.1.0",
-      "file": "mods/DeepOcean-1.1.0.dll",
-      "sha256": "8d7edbc8bd894dc754eb189ecf812947f009706c45f1f081cdd15b4126af63e3",
-      "size": 18429440
+      "version": "1.1.4",
+      "file": "mods/DeepOcean-1.1.4.dll",
+      "sha256": "dc5d65d477b2e583801c639b9deef67499d24177ce2b433bd902c4cf3730d648",
+      "size": 22023680
     },
     {
       "name": "FrogCave",
@@ -52,10 +52,10 @@
     },
     {
       "name": "GnomeJoint",
-      "version": "3.7.0",
-      "file": "mods/GnomeJoint-3.7.0.dll",
-      "sha256": "e18fef5c9f845de1dcd6285a7b4243879762ed8a0d693198c37b1ca501332c48",
-      "size": 2754560
+      "version": "3.7.2",
+      "file": "mods/GnomeJoint-3.7.2.dll",
+      "sha256": "b6414badf7199777471e0316e36114fb24729a0b13cc5b0ed79912205ef859bb",
+      "size": 2760192
     },
     {
       "name": "GnomeScience",
