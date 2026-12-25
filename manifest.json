@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-25T02:03:13Z",
+  "published": "2026-12-25T02:41:16Z",
   "updater": {
     "version": "0.3.8",
     "file": "plugins/GnomeUpdater-0.3.8.dll",
@@ -17,31 +17,31 @@
     },
     {
       "name": "Bar",
-      "version": "2.7.8",
-      "file": "mods/Bar-2.7.8.dll",
-      "sha256": "ae756f7c3a8f8181ee9a5eeea8455236a43e8ef3656b59e95198ecf26cf764cd",
-      "size": 40857088
+      "version": "2.8.0",
+      "file": "mods/Bar-2.8.0.dll",
+      "sha256": "6d25ac68230d24ac2be197116b351d022fa18d9a34a36f8622af676d39cea866",
+      "size": 40857600
     },
     {
       "name": "DeeperForest",
-      "version": "0.9.8",
-      "file": "mods/DeeperForest-0.9.8.dll",
-      "sha256": "18c0c3cf3bc37f3c3eb67473522e5f06e58038a58465ca41ab388f5ace90a6e0",
+      "version": "0.9.9",
+      "file": "mods/DeeperForest-0.9.9.dll",
+      "sha256": "ea8140ec3def17210b5735257a915fb4c68d21b92ab0774fb91eda152e01c208",
       "size": 29822464
     },
     {
       "name": "DeepOcean",
-      "version": "1.1.9",
-      "file": "mods/DeepOcean-1.1.9.dll",
-      "sha256": "01d24bea6e01fe09ff93555c054a750b8c42d442673644488ac9726b86f392c5",
+      "version": "1.2.0",
+      "file": "mods/DeepOcean-1.2.0.dll",
+      "sha256": "ee73eb3b7e4fc425b4564b11d8355ee9baebfe06742cdfb6f684a3745e0897a6",
       "size": 23431168
     },
     {
       "name": "FrogCave",
-      "version": "1.0.1",
-      "file": "mods/FrogCave-1.0.1.dll",
-      "sha256": "5316bd60b896f3307c0d05f699eb0fe039e0501d831242b2d6a6e7c650e59e14",
-      "size": 13047808
+      "version": "1.0.3",
+      "file": "mods/FrogCave-1.0.3.dll",
+      "sha256": "3790c9733a855243b0217dd6fb1c77ac7a7bb621246be65341120d820178402d",
+      "size": 13048320
     },
     {
       "name": "Geld",
@@ -52,10 +52,10 @@
     },
     {
       "name": "GnomeJoint",
-      "version": "3.7.7",
-      "file": "mods/GnomeJoint-3.7.7.dll",
-      "sha256": "96a24761e7352e0def84d3ec8636a8c66ffd2a07a22e0c18f4cff3172ab7614b",
-      "size": 2763264
+      "version": "3.7.8",
+      "file": "mods/GnomeJoint-3.7.8.dll",
+      "sha256": "c54722c3494b120be62e27d68794b1f127f77a9d9a724e882cc1539ef2786aa8",
+      "size": 2764800
     },
     {
       "name": "GnomeScience",
@@ -101,10 +101,10 @@
     },
     {
       "name": "Yaoki",
-      "version": "0.7.6",
-      "file": "mods/Yaoki-0.7.6.dll",
-      "sha256": "edc2c0764aee7428c8e43dd44fa7ea89ec67d128db75f7d9261aa247cd18a947",
-      "size": 41782272
+      "version": "0.7.8",
+      "file": "mods/Yaoki-0.7.8.dll",
+      "sha256": "706472c80f2b9cd43d10b953638be11b457595aca2f9af85292a3888b8910a9a",
+      "size": 41891840
     }
   ],
   "audio": [
