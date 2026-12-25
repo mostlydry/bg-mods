@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-24T23:17:07Z",
+  "published": "2026-12-25T01:08:36Z",
   "updater": {
     "version": "0.3.8",
     "file": "plugins/GnomeUpdater-0.3.8.dll",
@@ -17,17 +17,17 @@
     },
     {
       "name": "Bar",
-      "version": "2.7.3",
-      "file": "mods/Bar-2.7.3.dll",
-      "sha256": "2e1f1243cc1e0d8c37c4feb5d1741a150a24c364c06a56d102112a4b241c9d53",
-      "size": 22325248
+      "version": "2.7.5",
+      "file": "mods/Bar-2.7.5.dll",
+      "sha256": "3dd933de6fd7d7334eb0e3332636bc3d898534e0890b9a06778bd296ef92aa1d",
+      "size": 40854528
     },
     {
       "name": "DeeperForest",
-      "version": "0.9.5",
-      "file": "mods/DeeperForest-0.9.5.dll",
-      "sha256": "9eca60cfc01dc98b9fcfdcb1146da44f59d0d18bdf5aaebb42ec1d4a26536193",
-      "size": 27926016
+      "version": "0.9.6",
+      "file": "mods/DeeperForest-0.9.6.dll",
+      "sha256": "7987d04411b3e4c42241a06c4328702b02e6f02da4a39dfcb6da1c08faa1d8c4",
+      "size": 29822464
     },
     {
       "name": "DeepOcean",
@@ -52,10 +52,10 @@
     },
     {
       "name": "GnomeJoint",
-      "version": "3.7.4",
-      "file": "mods/GnomeJoint-3.7.4.dll",
-      "sha256": "32c750aed67f77748c9b3b49a177d7865a45a2a89d93333115ef8cf6cf5b3b75",
-      "size": 2759680
+      "version": "3.7.5",
+      "file": "mods/GnomeJoint-3.7.5.dll",
+      "sha256": "2768ad1f3c3563a30651cd232a5f70f1c81249467b1d4e0942c60059679fab2c",
+      "size": 2762240
     },
     {
       "name": "GnomeScience",
@@ -80,10 +80,10 @@
     },
     {
       "name": "Support",
-      "version": "0.3.7",
-      "file": "mods/Support-0.3.7.dll",
-      "sha256": "05b26317f2c187e0db71d648ebcd048ceb9327a2c1525ee90a028b99fff67d26",
-      "size": 2753536
+      "version": "0.3.8",
+      "file": "mods/Support-0.3.8.dll",
+      "sha256": "d0ee872762ae98da702767afe66db6e0129cb22fbc22e625cdaeca93929c05e1",
+      "size": 11336704
     },
     {
       "name": "Velociraptor",
@@ -101,10 +101,10 @@
     },
     {
       "name": "Yaoki",
-      "version": "0.6.9",
-      "file": "mods/Yaoki-0.6.9.dll",
-      "sha256": "e88a81a1e388fdfd8252b887c06a429866f1374565969be162ba9cd3240b1e72",
-      "size": 41377792
+      "version": "0.7.1",
+      "file": "mods/Yaoki-0.7.1.dll",
+      "sha256": "5dc233e1870e4b95a07395df11166736cd5affad8b7ef739a20dbb716c96cf4f",
+      "size": 41773568
     }
   ],
   "audio": [
