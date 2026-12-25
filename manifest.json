@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-25T01:08:36Z",
+  "published": "2026-12-25T01:44:15Z",
   "updater": {
     "version": "0.3.8",
     "file": "plugins/GnomeUpdater-0.3.8.dll",
@@ -17,31 +17,31 @@
     },
     {
       "name": "Bar",
-      "version": "2.7.5",
-      "file": "mods/Bar-2.7.5.dll",
-      "sha256": "3dd933de6fd7d7334eb0e3332636bc3d898534e0890b9a06778bd296ef92aa1d",
-      "size": 40854528
+      "version": "2.7.6",
+      "file": "mods/Bar-2.7.6.dll",
+      "sha256": "a8ff7371d66aef722be43ff5f603309341f7e128b5474b11bb0b80417da0c7b2",
+      "size": 40857088
     },
     {
       "name": "DeeperForest",
-      "version": "0.9.6",
-      "file": "mods/DeeperForest-0.9.6.dll",
-      "sha256": "7987d04411b3e4c42241a06c4328702b02e6f02da4a39dfcb6da1c08faa1d8c4",
+      "version": "0.9.7",
+      "file": "mods/DeeperForest-0.9.7.dll",
+      "sha256": "c6b9ec0a07c724a710bc58fb63cb43fb33a34f236b728981f694a620ea087a29",
       "size": 29822464
     },
     {
       "name": "DeepOcean",
-      "version": "1.1.8",
-      "file": "mods/DeepOcean-1.1.8.dll",
-      "sha256": "58c4f3c5016e8f69109b9f922d2aaedc15d0a6db0ec488650b9a06851cc4d59f",
+      "version": "1.1.9",
+      "file": "mods/DeepOcean-1.1.9.dll",
+      "sha256": "01d24bea6e01fe09ff93555c054a750b8c42d442673644488ac9726b86f392c5",
       "size": 23431168
     },
     {
       "name": "FrogCave",
-      "version": "0.9.7",
-      "file": "mods/FrogCave-0.9.7.dll",
-      "sha256": "bb21d6cb0be0cb008562c0f727e4c6a20ac392b21087ae6efa5451c1ddada876",
-      "size": 13046272
+      "version": "0.9.9",
+      "file": "mods/FrogCave-0.9.9.dll",
+      "sha256": "6b1aead80399b04d32f924a7c89f620519859e780f6a3926b5dbfacf1d58ff1f",
+      "size": 13046784
     },
     {
       "name": "Geld",
@@ -80,9 +80,9 @@
     },
     {
       "name": "Support",
-      "version": "0.3.8",
-      "file": "mods/Support-0.3.8.dll",
-      "sha256": "d0ee872762ae98da702767afe66db6e0129cb22fbc22e625cdaeca93929c05e1",
+      "version": "0.3.9",
+      "file": "mods/Support-0.3.9.dll",
+      "sha256": "506ecbe6538ab8fba18055183049be05344f0930a71fdd107cabccdaa412b194",
       "size": 11336704
     },
     {
@@ -101,10 +101,10 @@
     },
     {
       "name": "Yaoki",
-      "version": "0.7.1",
-      "file": "mods/Yaoki-0.7.1.dll",
-      "sha256": "5dc233e1870e4b95a07395df11166736cd5affad8b7ef739a20dbb716c96cf4f",
-      "size": 41773568
+      "version": "0.7.4",
+      "file": "mods/Yaoki-0.7.4.dll",
+      "sha256": "372a130096f10f242b62bd909f54e1a38718eca3fd20495ab7df614eaa8b899b",
+      "size": 41780736
     }
   ],
   "audio": [
