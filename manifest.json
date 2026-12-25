@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-25T02:41:16Z",
+  "published": "2026-12-25T14:56:17Z",
   "updater": {
     "version": "0.3.8",
     "file": "plugins/GnomeUpdater-0.3.8.dll",
@@ -45,10 +45,10 @@
     },
     {
       "name": "Geld",
-      "version": "1.5.5",
-      "file": "mods/Geld-1.5.5.dll",
-      "sha256": "3a3870ac569d6ba505b1eabc19ff5424c190a4cd34f7e58cae4c2cca633fdcd6",
-      "size": 6646784
+      "version": "1.5.7",
+      "file": "mods/Geld-1.5.7.dll",
+      "sha256": "779b2014b59f93136fdb053cfba83549a5d0cf2af150ce99d8736b3c3fd60dc1",
+      "size": 9288704
     },
     {
       "name": "GnomeJoint",
@@ -101,10 +101,10 @@
     },
     {
       "name": "Yaoki",
-      "version": "0.7.8",
-      "file": "mods/Yaoki-0.7.8.dll",
-      "sha256": "706472c80f2b9cd43d10b953638be11b457595aca2f9af85292a3888b8910a9a",
-      "size": 41891840
+      "version": "0.7.9",
+      "file": "mods/Yaoki-0.7.9.dll",
+      "sha256": "3e09c2782559f746c35a91b4c96141795b6a102bbec515245e28db0b8d145322",
+      "size": 41892864
     }
   ],
   "audio": [
