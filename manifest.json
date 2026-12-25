@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-25T14:56:17Z",
+  "published": "2026-12-25T15:27:28Z",
   "updater": {
     "version": "0.3.8",
     "file": "plugins/GnomeUpdater-0.3.8.dll",
@@ -31,17 +31,17 @@
     },
     {
       "name": "DeepOcean",
-      "version": "1.2.0",
-      "file": "mods/DeepOcean-1.2.0.dll",
-      "sha256": "ee73eb3b7e4fc425b4564b11d8355ee9baebfe06742cdfb6f684a3745e0897a6",
-      "size": 23431168
+      "version": "1.2.1",
+      "file": "mods/DeepOcean-1.2.1.dll",
+      "sha256": "29fbf8a01086b87f1547e19e9949c98508a126c23e669d8d4ef1894ac6acd3f3",
+      "size": 23440384
     },
     {
       "name": "FrogCave",
-      "version": "1.0.3",
-      "file": "mods/FrogCave-1.0.3.dll",
-      "sha256": "3790c9733a855243b0217dd6fb1c77ac7a7bb621246be65341120d820178402d",
-      "size": 13048320
+      "version": "1.0.4",
+      "file": "mods/FrogCave-1.0.4.dll",
+      "sha256": "1015c3ed7e6fa5b802496b63ec761325e3360413660aea23e3e5afebdb3f6d23",
+      "size": 13051392
     },
     {
       "name": "Geld",
