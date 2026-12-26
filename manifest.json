@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-26T10:43:42Z",
+  "published": "2026-12-26T11:29:18Z",
   "updater": {
     "version": "0.3.8",
     "file": "plugins/GnomeUpdater-0.3.8.dll",
@@ -45,10 +45,10 @@
     },
     {
       "name": "Geld",
-      "version": "1.5.8",
-      "file": "mods/Geld-1.5.8.dll",
-      "sha256": "3a291b56326c9427e1a4260588081534bef038fb3117cc56b7db79dbc081eea4",
-      "size": 9289216
+      "version": "1.5.9",
+      "file": "mods/Geld-1.5.9.dll",
+      "sha256": "07d49e45fc61cb7ebde991a6e0eb81a36ff871aec41d484a50afe2e832707bf1",
+      "size": 9288192
     },
     {
       "name": "GnomeJoint",
