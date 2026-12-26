@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-26T11:29:18Z",
+  "published": "2026-12-26T11:44:11Z",
   "updater": {
     "version": "0.3.8",
     "file": "plugins/GnomeUpdater-0.3.8.dll",
@@ -45,9 +45,9 @@
     },
     {
       "name": "Geld",
-      "version": "1.5.9",
-      "file": "mods/Geld-1.5.9.dll",
-      "sha256": "07d49e45fc61cb7ebde991a6e0eb81a36ff871aec41d484a50afe2e832707bf1",
+      "version": "1.6.0",
+      "file": "mods/Geld-1.6.0.dll",
+      "sha256": "1696a8ecfe872cd2d775ca3445dd4da448debf488ca50e4cd0317b2da40f5846",
       "size": 9288192
     },
     {
@@ -59,10 +59,10 @@
     },
     {
       "name": "GnomeScience",
-      "version": "2.0.0",
-      "file": "mods/GnomeScience-2.0.0.dll",
-      "sha256": "f09b4fe9f8285254c40815145b7635713d1f2eed2e7394aa7bdd7949e67b99e8",
-      "size": 16478208
+      "version": "2.0.2",
+      "file": "mods/GnomeScience-2.0.2.dll",
+      "sha256": "18d34800803f3368028504de70c905ad7c9d5649bdc1691490f57671fc9a1aff",
+      "size": 16478720
     },
     {
       "name": "MuricaGnomes",
