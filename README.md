@@ -34,7 +34,7 @@ These mods are completely designed to work in English, Spanish or German. Other 
 | Bar | more house upgrades (find a hammer first), a bar with drinks, a boombox, a big bong, the alchemist's table, a marble turret, friendly NPCs and a sublevel |
 | Geld | money as loot, chest limits, Blackjack, the Coin Press, a slot machine, a recipe book, the Methrowave, the Science Table |
 | Weaponry | guns, weapon potions, darts, gloves, a turret, a backpack |
-| GnomeScience | jetpack, ZAP gun, crawling boots (built at Geld's Science Table once unlocked) |
+| GnomeScience | jetpack, ZAP gun, crawling boots (built at Geld's Science Table once unlocked), the Acid Flask |
 | MuricaGnomes | the arcane launcher and more |
 | AlternateDudes | occasionally exchange the old man with other, more challenging targets. Only may happen in day 6+ |
 | Velociraptor | a portal event with a laser raptor |
